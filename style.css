@@ -1,0 +1,109 @@
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Poppins',sans-serif;
+background:#0F0F0F;
+color:white;
+overflow-x:hidden;
+}
+section{padding:120px 10%;}
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+background:url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1920&auto=format&fit=crop') center/cover;
+}
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+.hero-content{position:relative;z-index:2;}
+.small-title{
+letter-spacing:8px;
+color:#C8A97E;
+margin-bottom:20px;
+}
+.hero h1{
+font-size:80px;
+line-height:1.1;
+margin-bottom:30px;
+}
+.desc{
+max-width:700px;
+margin:auto;
+color:#ccc;
+line-height:1.8;
+}
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:16px 36px;
+border:1px solid #C8A97E;
+border-radius:40px;
+color:#C8A97E;
+text-decoration:none;
+transition:0.3s;
+}
+.btn:hover{
+background:#C8A97E;
+color:black;
+}
+.section-title{
+color:#C8A97E;
+letter-spacing:5px;
+margin-bottom:20px;
+}
+h2{
+font-size:56px;
+margin-bottom:30px;
+}
+.about p,.project-text p{
+color:#aaa;
+line-height:2;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+margin-top:60px;
+}
+.card{
+padding:40px;
+border:1px solid #222;
+border-radius:30px;
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-10px);
+border-color:#C8A97E;
+}
+.project{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+margin-top:100px;
+}
+.project-image{
+height:450px;
+border-radius:30px;
+background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop') center/cover;
+}
+.second{
+background:url('https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1400&auto=format&fit=crop') center/cover;
+}
+.story{
+text-align:center;
+background:#151515;
+}
+.contact{text-align:center;}
+@media(max-width:900px){
+.hero h1{font-size:48px;}
+.cards{grid-template-columns:1fr;}
+.project{grid-template-columns:1fr;}
+h2{font-size:38px;}
+}
